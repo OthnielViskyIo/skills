@@ -1,6 +1,6 @@
 ---
-name: "discover"
-description: "Research a user story as the first step of implementing it: understand the flow from the user's perspective, all moving parts, and what this ticket covers, then save it as an Obsidian note. Use only when the user explicitly writes /discover; never for a plain mention of the word."
+name: "investigate"
+description: "Research a user story as the first step of implementing it: understand the flow from the user's perspective, all moving parts, and what this ticket covers, then save it as an Obsidian note. Use only when the user explicitly writes /investigate; never for a plain mention of the word."
 inputs:
   - story: "The user story: Jira key, URL or pasted text (required)."
   - feature: "Feature folder name under luminus/ (optional). Inferred if not given."
