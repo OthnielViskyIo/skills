@@ -250,6 +250,6 @@ type Direction = "north" | "south";
 
 ## 18. Comments and Documentation
 
-- Use JSDoc (`/** */`) on all exported types, interfaces, and functions. Describe intent, not implementation.
+- Do not write JSDoc (`/** */`) and never ask for it, in new code or in a code review. Make names and types carry the intent. Use a plain `//` comment only for a non-obvious *why*.
 - Do not use `@ts-ignore`; use `@ts-expect-error` with a comment explaining the suppression.
 - If a workaround is needed due to a TypeScript limitation, link to the relevant issue or explain the constraint.
