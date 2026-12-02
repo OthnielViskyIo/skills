@@ -7,7 +7,7 @@ inputs:
   - project: "Project (repo or folder) the plan is for (optional). Defaults to the current working directory."
 ---
 
-Write the implementation plan for [story]. It comes after `/pre-refinement` and `/research`: their job was to understand the ticket, this one turns the agreed decisions into concrete steps. Someone should be able to implement the plan without having to make a single decision of their own.
+Write the implementation plan for [story]. It comes after `/pre-refinement` and `/discover`: their job was to understand the ticket, this one turns the agreed decisions into concrete steps. Someone should be able to implement the plan without having to make a single decision of their own.
 
 The implementation is done with `/tdd`, unless the user says otherwise. Shape the plan for it: vertical slices, each with the behavior it adds and the seam it is tested at.
 
@@ -22,7 +22,7 @@ Two standing rules:
 
 1. If [story] is a Jira key or URL, fetch it with the Atlassian MCP: description, acceptance criteria, comments, parent/epic, linked issues and subtasks. The description is often in a custom field ("US Description", "Requirements and Acceptance Criteria"), so fetch all fields with their names. If [story] is pasted text, use it as is and look up any ticket keys it mentions.
 2. Search the Obsidian vault (`/Users/othnielvisky/IO_obsidian/luminus`) for the ticket key and the feature: the research note in `<feature>/research/`, the pre-refinement note in `<feature>/refinement/`, plans of sibling tickets in `<feature>/plans/`, and the user's own notes. The notes of this ticket hold the decisions this plan builds on. Don't redo their research, and don't contradict their decisions without asking. Notes of earlier tickets may be outdated: use them as background only. Where they disagree with the glossary, model, ADRs or the current code, follow the order in "Sources of truth" in `~/.claude/CLAUDE.md`.
-3. If there is no research note, say so and ask whether to run `/research` first or continue without it.
+3. If there is no research note, say so and ask whether to run `/discover` first or continue without it.
 4. Read the rules for the technologies involved: the user's rules in `~/.claude/rules/`, plus the project's `CLAUDE.md`, `CONTRIBUTING.md` and lint/format configs. The plan must follow them. If a technology has no rules file, tell the user and ask for one before continuing. Never read `.ai-rulez/`, `.cursor/` or other agent rules folders.
 5. Explore [project] in enough depth to name the exact files, modules and functions each step touches, and the existing patterns to follow. Look facts up in the code instead of asking the user. Stay inside [project]: other repos or teams are dependencies, not steps.
 
